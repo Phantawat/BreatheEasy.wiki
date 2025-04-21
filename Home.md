@@ -2,4 +2,7 @@
 
 This Wiki contains all the project documents and design details for the **BreatheEasy**, a web application designed to address concerns about air pollution and indoor air quality's effects on health. 
 ## Documents
+- [[Background & Motivation]]
+- [[Testing Plan]]
+- [[ML Integration]]
 - [Presentation Slides (Canva)](https://www.canva.com/design/DAGlQIwvShQ/d8BnJ-GhWSGcKp7qmETauQ/edit)
