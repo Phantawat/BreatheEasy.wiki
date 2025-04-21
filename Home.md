@@ -4,5 +4,5 @@ This Wiki contains all the project documents and design details for the **Breath
 ## Documents
 - [[Background & Motivation]]
 - [[Testing Plan]]
-- [[ML Integration]]
+- [[Prediction Model]]
 - [Presentation Slides (Canva)](https://www.canva.com/design/DAGlQIwvShQ/d8BnJ-GhWSGcKp7qmETauQ/edit)
